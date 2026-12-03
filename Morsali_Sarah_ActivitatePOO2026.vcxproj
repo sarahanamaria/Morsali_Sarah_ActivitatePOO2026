@@ -125,6 +125,7 @@
   <ItemGroup>
     <ClCompile Include="Activitate_personala1.cpp" />
     <ClCompile Include="Activitate_personala2.cpp" />
+    <ClCompile Include="Activitate_personala3.cpp" />
     <ClCompile Include="Seminar01.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
     </ClCompile>
